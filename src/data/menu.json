@@ -9,7 +9,7 @@
       "id": "lunch",
       "cat": "14",
       "name": "Lunch",
-      "hours": "Daily 11 AM – 4 PM",
+      "hours": "Tue – Sun 11 AM – 4 PM",
       "sections": [
         {
           "name": "Appetizers & Soup",
@@ -87,7 +87,7 @@
       "id": "dinner",
       "cat": "15",
       "name": "Dinner",
-      "hours": "Daily 4 PM – 9 PM",
+      "hours": "Tue – Sun 4 PM – 9 PM",
       "sections": [
         {
           "name": "Appetizers & Soup",
@@ -211,7 +211,7 @@
       "id": "bar",
       "cat": "16",
       "name": "Bar",
-      "hours": "Daily 11 AM – 9 PM",
+      "hours": "Tue – Sun 11 AM – 9 PM",
       "sections": [
         {
           "name": "Cocktails",
