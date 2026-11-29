@@ -1,0 +1,304 @@
+{
+  "notes": [
+    "GF = gluten-free · V = vegetarian · VG = vegan · opt = option available.",
+    "An 18% gratuity is added for parties of 8 or more.",
+    "Some dishes contain raw or lightly cooked ingredients. If you have health concerns, please choose fully cooked options."
+  ],
+  "menus": [
+    {
+      "id": "lunch",
+      "cat": "14",
+      "name": "Lunch",
+      "hours": "Daily 11 AM – 4 PM",
+      "sections": [
+        {
+          "name": "Appetizers & Soup",
+          "note": "First bites from today's harvest.",
+          "items": [
+            {"name": "Whipped Ricotta", "price": "9", "desc": "Whipped lemon ricotta, extra virgin olive oil, house-made focaccia"},
+            {"name": "Focaccia Dukkah", "price": "7", "desc": "Warm house-made focaccia, pistachio dukkah, extra virgin olive oil"},
+            {"name": "Truffle Arancini", "tags": "V", "price": "14", "desc": "Crispy risotto, cheese, Parmesan, tomato sauce"},
+            {"name": "Roasted Vegetable & Hummus", "tags": "VG · GF opt", "price": "14", "desc": "Sweet Earth Farms seasonal vegetables, hummus, edamame, pita. Add Moroccan spiced beef mince $6 · Creekside Creamery feta $2"},
+            {"name": "Crispy Brussels Sprouts", "tags": "GF · V", "price": "14", "desc": "Maple balsamic, Parmesan"},
+            {"name": "Fraser Valley Fried Chicken", "price": "19", "desc": "Buttermilk fried chicken thighs, pickled cucumber, hot honey or Upriver hot sauce, apple slaw"},
+            {"name": "New England Clam Chowder", "price": "14", "desc": "Clams, potato, cream, onion, celery, bacon, herbs"},
+            {"name": "Maple Roasted Squash & Chorizo Bisque", "price": "15", "desc": "Fraser Valley squash, house-made chorizo, brown butter"},
+            {"name": "Ahi Tuna Tataki", "tags": "GF", "price": "21", "desc": "Sesame-crusted tuna, coconut leche de tigre, miso chili oil, mizuna, tatsoi, togarashi, silgochu"}
+          ]
+        },
+        {
+          "name": "La Burrata",
+          "note": "Creamy burrata with house-made accents. Add gluten-free bread $2.",
+          "items": [
+            {"name": "Upriver Caprese", "tags": "GF opt", "price": "18.50", "desc": "Macerated gem tomatoes, fresh basil, pistachio pesto, extra virgin olive oil"},
+            {"name": "Burrata Panzanella", "tags": "GF opt", "price": "19", "desc": "Sun-dried tomato and roasted red pepper passata, olives, miso chili oil, togarashi"},
+            {"name": "Burrata e Prosciutto", "tags": "GF opt", "price": "19.50", "desc": "Pistachio pesto, prosciutto, Mission figs, hot honey"},
+            {"name": "Beet & Burrata", "tags": "GF opt", "price": "20", "desc": "Squash purée, pickled mixed beets, crispy sage, balsamic reduction"}
+          ]
+        },
+        {
+          "name": "Salads",
+          "note": "Crisp, seasonal and rooted in the region. Add chicken $8 · sockeye salmon $10 · shrimp $9.",
+          "items": [
+            {"name": "Upriver Caesar", "price": "14", "desc": "Charred romaine, house Caesar dressing, bacon, shaved Parmesan, herb croutons, fried capers"},
+            {"name": "Lemongrass Rice Noodle Salad", "tags": "GF", "price": "16", "desc": "Lemongrass rice noodles, rice noodle crisps, pickled vegetables and shiitake, greens, miso chili oil, togarashi, yuzu ponzu dressing, silgochu"},
+            {"name": "Beet & Arugula Salad", "tags": "GF", "price": "16", "desc": "Pickled beets, arugula, goat cheese, candied pecans, maple balsamic dressing, furikake"},
+            {"name": "Turkey Cobb Landing", "tags": "GF", "price": "24", "desc": "JD Farms turkey, live lettuce, edamame, bacon, avocado, soft-boiled egg, Stilton, house vinaigrette"}
+          ]
+        },
+        {
+          "name": "Pasta & Noodles",
+          "note": "Hand-rolled in our kitchen every morning. Add chicken $8 · sockeye salmon $10 · shrimp $9 · warm house focaccia $2.",
+          "items": [
+            {"name": "Linguine al Pesto", "tags": "V", "price": "19", "desc": "Pistachio pesto, macerated gem tomatoes, Parmesan, herbs"},
+            {"name": "Truffle Tagliatelle", "tags": "V", "price": "19", "desc": "Hand-rolled pasta, black truffle cream, Myca Farms mushrooms, Parmesan tuile, chives"},
+            {"name": "Spicy Chorizo Rigatoni", "price": "19", "desc": "House chorizo crumble, San Marzano tomato, lemon ricotta, basil"},
+            {"name": "Short Rib Pappardelle", "price": "24", "desc": "Slow-braised BC beef short rib ragù, Parmesan, pangrattato"},
+            {"name": "Seafood Cioppino Fettuccine", "price": "30", "desc": "Mussels, lingcod, shrimp, sockeye salmon, pangrattato"}
+          ]
+        },
+        {
+          "name": "Handhelds & Lunch Mains",
+          "note": "Served with fries, house salad or soup.",
+          "items": [
+            {"name": "The Valley Smash Burger", "price": "21", "desc": "Double smash patty, aged cheddar, charred onion, burger sauce, lettuce, tomato, brioche bun"},
+            {"name": "Upriver Chicken Ciabatta", "price": "21", "desc": "Grilled Fraser Valley chicken, Granny Smith apple, double brie, cranberry aioli, avocado"},
+            {"name": "Lingcod & Frites", "price": "20", "desc": "West Coast lingcod, hand-cut fries and clam chowder, tartar sauce"},
+            {"name": "Wild BC Salmon Burger", "price": "22", "desc": "Wild BC salmon (4 oz), dill aioli, dill pickle, arugula, tomato, toasted brioche"},
+            {"name": "Wiener Schnitzel Ciabatta", "price": "22", "desc": "Grain-fed veal cutlet, provolone, Upriver hot sauce or tomato sauce, arugula"},
+            {"name": "Turkey Brie Melt", "price": "22", "desc": "JD Farms turkey, double brie, bacon, cranberry aioli, focaccia"},
+            {"name": "The Italian Job", "price": "24", "desc": "Stracciatella, Genoa salami, mortadella, prosciutto, pistachio pesto, hot honey, arugula, focaccia"},
+            {"name": "Short Rib French Dip", "price": "24", "desc": "Slow-braised BC short rib, provolone, horseradish cream, au jus, toasted hoagie"}
+          ]
+        },
+        {
+          "name": "Desserts",
+          "note": "House-baked treats to linger over.",
+          "items": [
+            {"name": "Pumpkin Cheesecake", "price": "12", "desc": "Spiced maple crumble, vanilla crème anglaise"},
+            {"name": "Sticky Toffee Pudding", "price": "11", "desc": "Warm date cake, house toffee sauce, vanilla ice cream, candied walnuts"},
+            {"name": "Apple & Blueberry Cobbler", "price": "10", "desc": "Apples, blueberries, maple rolled-oat crumble, vanilla ice cream"},
+            {"name": "Gelato", "price": "9", "desc": "Curated seasonal flavours"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinner",
+      "cat": "15",
+      "name": "Dinner",
+      "hours": "Daily 4 PM – 9 PM",
+      "sections": [
+        {
+          "name": "Appetizers & Soup",
+          "note": "First bites from today's harvest.",
+          "items": [
+            {"name": "Whipped Ricotta", "price": "9", "desc": "Whipped lemon ricotta, extra virgin olive oil, house-made focaccia"},
+            {"name": "Focaccia Dukkah", "price": "7", "desc": "Warm house-made focaccia, pistachio dukkah, extra virgin olive oil"},
+            {"name": "Truffle Arancini", "tags": "V", "price": "14", "desc": "Crispy risotto, cheese, Parmesan, tomato sauce"},
+            {"name": "Roasted Vegetable & Hummus", "tags": "VG · GF opt", "price": "14", "desc": "Sweet Earth Farms seasonal vegetables, hummus, edamame, pita. Add Moroccan spiced beef mince $6 · Creekside Creamery feta $2"},
+            {"name": "Crispy Brussels Sprouts", "tags": "GF · V", "price": "14", "desc": "Maple balsamic, Parmesan"},
+            {"name": "New England Clam Chowder", "price": "14", "desc": "Clams, potato, cream, onion, celery, bacon, herbs"},
+            {"name": "Maple Roasted Squash & Chorizo Bisque", "price": "15", "desc": "Fraser Valley squash, house-made chorizo, brown butter"},
+            {"name": "Fraser Valley Fried Chicken", "price": "19", "desc": "Buttermilk fried chicken thighs, pickled cucumber, hot honey or Upriver hot sauce, apple slaw"},
+            {"name": "Ahi Tuna Tataki", "tags": "GF", "price": "21", "desc": "Sesame-crusted tuna, coconut leche de tigre, miso chili oil, mizuna, tatsoi, togarashi, silgochu"},
+            {"name": "Charcuterie & Cheese Board", "tags": "GF opt", "price": "28", "desc": "Creekside Creamery cheeses, cured meats, seasonal preserves, crostini"},
+            {"name": "Seared Scallops", "tags": "GF", "price": "28", "desc": "Pan-seared scallops, cauliflower purée, brown butter, toasted hazelnuts, lemon parsley crisps"}
+          ]
+        },
+        {
+          "name": "La Burrata",
+          "note": "Creamy burrata with house-made accents. Add gluten-free bread $2.",
+          "items": [
+            {"name": "Upriver Caprese", "tags": "GF opt", "price": "18.50", "desc": "Macerated gem tomatoes, fresh basil, pistachio pesto, extra virgin olive oil"},
+            {"name": "Burrata Panzanella", "tags": "GF opt", "price": "19", "desc": "Sun-dried tomato and roasted red pepper passata, olives, miso chili oil, togarashi"},
+            {"name": "Burrata e Prosciutto", "tags": "GF opt", "price": "19.50", "desc": "Pistachio pesto, prosciutto, Mission figs, hot honey"},
+            {"name": "Beet & Burrata", "tags": "GF opt", "price": "20", "desc": "Squash purée, pickled mixed beets, crispy sage, balsamic reduction"}
+          ]
+        },
+        {
+          "name": "Salads",
+          "note": "Crisp, seasonal and rooted in the region. Add chicken $8 · sockeye salmon $10 · shrimp $9.",
+          "items": [
+            {"name": "Upriver Caesar", "price": "16", "desc": "Charred romaine hearts, house Caesar dressing, Parmesan, herb croutons, fried capers"},
+            {"name": "Lemongrass Rice Noodle Salad", "tags": "GF", "price": "16", "desc": "Lemongrass rice noodles, rice noodle crisps, pickled vegetables, shiitake, miso chili oil, togarashi, yuzu ponzu dressing, silgochu"},
+            {"name": "Beet & Arugula Salad", "tags": "GF", "price": "17", "desc": "Pickled beets, arugula, shaved fennel, goat cheese, candied pecans, maple balsamic dressing, furikake"},
+            {"name": "Turkey Cobb Landing", "tags": "GF", "price": "26", "desc": "JD Farms roasted turkey, bacon, edamame, avocado, live lettuce, soft-boiled egg, Stilton, house vinaigrette"}
+          ]
+        },
+        {
+          "name": "Pasta & Noodles",
+          "note": "Hand-rolled in our kitchen every morning. Add chicken $8 · sockeye salmon $10 · shrimp $9 · warm house focaccia $2.50.",
+          "items": [
+            {"name": "Linguine al Pesto", "tags": "V", "price": "24", "desc": "Pistachio pesto, macerated gem tomatoes, Parmesan, herbs"},
+            {"name": "Truffle Tagliatelle", "tags": "V", "price": "26", "desc": "Hand-rolled pasta, black truffle cream, Myca Farms mushrooms, Parmesan tuile, chives"},
+            {"name": "Spicy Chorizo Rigatoni", "price": "28", "desc": "House chorizo crumble, San Marzano tomato, lemon ricotta, basil"},
+            {"name": "Short Rib Pappardelle", "price": "29", "desc": "Slow-braised BC beef short rib ragù, Parmesan, pangrattato"},
+            {"name": "Seafood Cioppino Fettuccine", "price": "30", "desc": "Mussels, lingcod, shrimp, sockeye salmon, pangrattato"}
+          ]
+        },
+        {
+          "name": "Handhelds",
+          "note": "Served with fries, house salad or soup.",
+          "items": [
+            {"name": "The Valley Smash Burger", "price": "22", "desc": "Double smash patty, aged cheddar, charred onion, burger sauce, lettuce, tomato, brioche bun"},
+            {"name": "Upriver Chicken Ciabatta", "price": "22", "desc": "Grilled Fraser Valley chicken, Granny Smith apple, double brie, avocado, cranberry aioli"},
+            {"name": "The Italian Job", "price": "22", "desc": "Stracciatella, hot honey, Genoa salami, mortadella, prosciutto, pistachio pesto, arugula, focaccia"},
+            {"name": "BC Salmon Burger", "price": "24", "desc": "Sockeye salmon (4 oz), dill aioli, pickled cucumber, arugula, tomato, toasted brioche"},
+            {"name": "Short Rib French Dip", "price": "24", "desc": "Slow-braised BC short rib, provolone, horseradish cream, au jus, toasted hoagie"}
+          ]
+        },
+        {
+          "name": "Mains",
+          "note": "Evening classics rooted in local flavours. Available 4 PM to close.",
+          "items": [
+            {"name": "Lingcod & Frites", "price": "29", "desc": "West Coast lingcod, hand-cut fries, tartar sauce, apple slaw"},
+            {"name": "Chicken Supreme", "tags": "GF opt", "price": "30", "desc": "Fraser Valley free-range chicken, sauce suprême, smashed potato, seasonal vegetables"},
+            {"name": "BC Salmon", "tags": "GF", "price": "32", "desc": "Salmon, cannellini bean, artichoke and kale ragù, lemon parsley crisps"},
+            {"name": "Fraser Valley Duck Breast", "tags": "GF", "price": "33", "desc": "Squash risotto, port, Mission fig and dark chocolate sauce, seasonal vegetables"},
+            {"name": "Braised Short Rib", "tags": "GF", "price": "46", "desc": "18-hour braised short rib, mashed potato, gremolata, red wine glaze"},
+            {"name": "AAA Alberta Beef Striploin", "tags": "GF", "price": "52", "desc": "10 oz aged striploin, mashed potato, seasonal vegetables, red wine glaze. Add peppercorn sauce $3 · butter garlic shrimp $9"}
+          ]
+        },
+        {
+          "name": "Sides",
+          "items": [
+            {"name": "Sautéed Gourmet Mushrooms", "tags": "GF · VG", "price": "9", "desc": "Myca Farms chef's blend, garlic, sea salt"},
+            {"name": "Creamy Black Kale", "tags": "GF · V", "price": "9", "desc": "Fraser Valley black kale with shallots, garlic, Parmesan, cream and spinach purée"}
+          ]
+        },
+        {
+          "name": "Desserts",
+          "note": "House-baked treats to linger over.",
+          "items": [
+            {"name": "Pumpkin Cheesecake", "price": "12", "desc": "Spiced maple crumble, vanilla crème anglaise"},
+            {"name": "Sticky Toffee Pudding", "price": "11", "desc": "Warm date cake, house toffee sauce, vanilla ice cream, candied walnuts"},
+            {"name": "Apple & Blueberry Cobbler", "price": "10", "desc": "Apples, blueberries, maple rolled-oat crumble, vanilla ice cream"},
+            {"name": "Gelato", "price": "9", "desc": "Curated seasonal flavours"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brunch",
+      "cat": "18",
+      "name": "Brunch",
+      "hours": "Sat – Sun 10 AM – 2:30 PM",
+      "sections": [
+        {
+          "name": "Weekend Brunch",
+          "items": [
+            {"name": "Eggs Benny", "price": "20–22", "desc": "Soft-poached eggs and hollandaise on your choice of prosciutto with focaccia and arugula ($22), smoked BC salmon on an English muffin with avocado, red onion and capers ($22), or Fraser Valley ham on an English muffin with greens ($20)"},
+            {"name": "Upriver Breakfast Board", "tags": "GF opt", "price": "19", "desc": "Two eggs your way, bacon or sausage, roasted tomato, sourdough toast, crispy smashed potato"},
+            {"name": "Two-Egg Omelette", "price": "18", "desc": "Your choice of ham, bacon, chicken, mushrooms or cheddar, with roasted tomato, crispy smashed potato and sourdough toast"},
+            {"name": "Avocado Toast", "tags": "V", "price": "16", "desc": "Sourdough, smashed avocado, pistachio dukkah, soft-poached egg, watermelon radish, miso chili oil, silgochu"},
+            {"name": "Stuffed Swiss Egg Crêpes", "price": "18", "desc": "Savoury (BC salmon, chicken, mushrooms, Gruyère or Swiss, with Mornay sauce) or sweet (crème brûlée custard, strawberries, or banana-toffee-coffee cream, with maple syrup)"},
+            {"name": "Crème Brûlée French Toast", "tags": "V", "price": "18", "desc": "Thick-cut brioche, crème brûlée custard, fresh berries, candied pecans, whipped vanilla cream"},
+            {"name": "Strawberry Waffle", "price": "22", "desc": "Sweet waffle, strawberry coulis, whipped vanilla cream, fresh strawberries"},
+            {"name": "Banoffee Waffle", "price": "22", "desc": "Sweet waffle, toffee, banana, coffee cream, cocoa"},
+            {"name": "Upriver Chicken & Waffle", "price": "24", "desc": "Corn waffle, buttermilk fried chicken, pickled red onion, hot honey, apple slaw"},
+            {"name": "Turkey Cobb Landing", "tags": "GF", "price": "24", "desc": "JD Farms roasted turkey, bacon, edamame, avocado, mixed lettuce, soft-boiled egg, Stilton, house vinaigrette"},
+            {"name": "Lingcod & Frites", "price": "20", "desc": "West Coast lingcod, clam chowder, hand-cut fries, tartar sauce"},
+            {"name": "Brunch Burger", "price": "22", "desc": "BC beef patty, fried egg, aged cheddar, bacon, house sauce, brioche, crispy smashed potato"},
+            {"name": "Short Rib French Dip", "price": "24", "desc": "Slow-braised BC short rib, caramelized onion, arugula, provolone, horseradish cream, au jus, toasted hoagie"},
+            {"name": "The Classic Steak & Eggs", "tags": "GF opt", "price": "35", "desc": "Fried eggs, crispy smashed potatoes, hollandaise, arugula fennel salad"},
+            {"name": "Add a Brunch Drink", "price": "7.50", "desc": "Mimosa, Caesar (2 oz) or a glass of prosecco"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "cat": "16",
+      "name": "Bar",
+      "hours": "Daily 11 AM – 9 PM",
+      "sections": [
+        {
+          "name": "Cocktails",
+          "items": [
+            {"name": "Negroni (3 oz)", "price": "16", "desc": "Beefeater gin, Campari, Martini Rosso"},
+            {"name": "Manhattan (3 oz)", "price": "16", "desc": "Lot 40, Martini Rosso, bitters"},
+            {"name": "Old Fashioned (2 oz)", "price": "16", "desc": "Canadian whisky, demerara sugar, bitters"},
+            {"name": "Crown Royal Whisky Sour (2 oz)", "price": "16", "desc": "Crown Royal, lemon juice, simple syrup, egg white"},
+            {"name": "Espresso Martini (3 oz)", "price": "16", "desc": "Absolut vodka, Kahlúa, espresso, vanilla"},
+            {"name": "Limoncello Martini (2 oz)", "price": "16", "desc": "Limoncello, Absolut Vanilia"},
+            {"name": "Cosmopolitan", "price": "16", "desc": "Cointreau, lime juice, cranberry"},
+            {"name": "Margarita (2 oz)", "price": "16", "desc": "Olmeca Gold tequila; lime, strawberry, coconut or pineapple. Upgrade to Don Julio or Patrón +$3"},
+            {"name": "Lime Mojito", "price": "16", "desc": "White rum, fresh lime, muddled mint, simple syrup, soda"},
+            {"name": "Moscow Mule", "price": "16", "desc": "Absolut vodka, ginger beer, fresh lime"},
+            {"name": "Red Sangria (5 oz)", "price": "16", "desc": "Red wine, St-Rémy brandy, berries"},
+            {"name": "White Sangria (5 oz)", "price": "16", "desc": "White wine, peach liqueur, peaches"}
+          ]
+        },
+        {
+          "name": "Zero Proof",
+          "items": [
+            {"name": "Lime Mojito", "price": "8"},
+            {"name": "Virgin Caesar", "price": "8"},
+            {"name": "Piña Colada", "price": "8"},
+            {"name": "Shirley Temple", "price": "8"},
+            {"name": "Guinness", "price": "8"},
+            {"name": "Corona", "price": "8"}
+          ]
+        },
+        {
+          "name": "Draft Beer",
+          "items": [
+            {"name": "Knotty Blonde Ale", "price": "8", "desc": "Old Yale Brewing, Chilliwack"},
+            {"name": "Apple Cider", "price": "8"},
+            {"name": "Rotating Tap", "price": "9", "desc": "Old Yale Brewing"},
+            {"name": "West Coast IPA", "price": "9"},
+            {"name": "Peroni (16 oz)", "price": "10"},
+            {"name": "Asahi (16 oz)", "price": "10"},
+            {"name": "Guinness (20 oz)", "price": "12"}
+          ]
+        },
+        {
+          "name": "Bottled Beer & Cider",
+          "items": [
+            {"name": "Corona (330 ml)", "price": "8"},
+            {"name": "Budweiser (341 ml)", "price": "8"},
+            {"name": "Stella Artois (330 ml)", "price": "9"},
+            {"name": "Kronenbourg 1664 Blanc (330 ml)", "price": "9"}
+          ]
+        },
+        {
+          "name": "Shots (2 oz)",
+          "items": [
+            {"name": "Jäger Bomb", "price": "8"},
+            {"name": "Lemon Drop", "price": "8"},
+            {"name": "Green Tea", "price": "8"}
+          ]
+        },
+        {
+          "name": "Liqueurs & Port (2 oz)",
+          "items": [
+            {"name": "Grappa", "price": "8"},
+            {"name": "Limoncello", "price": "8"},
+            {"name": "Hennessy VS", "price": "10"},
+            {"name": "Taylor Fladgate 10 Year", "price": "14"}
+          ]
+        },
+        {
+          "name": "Scotch (1 oz)",
+          "items": [
+            {"name": "Chivas Regal", "price": "11"},
+            {"name": "Johnnie Walker Black", "price": "11"},
+            {"name": "The Glenlivet 12", "price": "11"}
+          ]
+        },
+        {
+          "name": "Non-Alcoholic",
+          "items": [
+            {"name": "Tea & Filter Coffee", "price": "5"},
+            {"name": "Pop", "price": "5"},
+            {"name": "Ginger Beer", "price": "6"},
+            {"name": "Sparkling or Still Water", "price": "6.50"},
+            {"name": "Red Bull", "price": "7"},
+            {"name": "Bottled Still or Sparkling Water", "price": "7.50"}
+          ]
+        }
+      ]
+    }
+  ]
+}

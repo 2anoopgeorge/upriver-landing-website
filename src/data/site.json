@@ -1,0 +1,40 @@
+{
+  "name": "Upriver Landing",
+  "domain": "https://upriverlanding.com",
+  "phone_display": "778-704-2390",
+  "phone_tel": "+17787042390",
+  "email": "info@upriverlanding.com",
+  "events_email": "operations@upriverlanding.com",
+  "street": "9254 Nowell Street",
+  "city": "Chilliwack",
+  "region": "BC",
+  "postal": "V2P 2A5",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Upriver+Landing+9254+Nowell+St+Chilliwack+BC",
+  "maps_embed": "https://www.google.com/maps?q=Upriver+Landing,+9254+Nowell+St,+Chilliwack,+BC+V2P+2A5&output=embed",
+  "toast_reservations": "https://tables.toasttab.com/restaurants/3298eaeb-1516-4227-8aae-4954fe77d37d/findTime",
+  "toast_giftcards": "https://order.toasttab.com/egiftcards/upriverlanding-9254-nowell-street",
+  "ubereats": "https://www.ubereats.com/ca/store/upriver-landing/rQb_NAcfXpO0IejcXMUaJQ",
+  "doordash": "https://www.doordash.com/store/upriver-landing-chilliwack-52404254/121762703/",
+  "social": {
+    "Instagram": "https://www.instagram.com/upriverlanding",
+    "Facebook": "https://www.facebook.com/upriverlanding",
+    "X": "https://x.com/upriverlanding",
+    "YouTube": "https://www.youtube.com/@UpriverLanding"
+  },
+  "ga4_id": "",
+  "announcement": "Holiday hours: open Mondays Dec 14, 21 & 28, 11 AM – 9 PM · Gift card bonus until Dec 15",
+  "announcement_link": "gift-cards",
+  "hours": [
+    ["Monday", "Closed"],
+    ["Tuesday – Friday", "11:00 AM – 9:00 PM"],
+    ["Saturday – Sunday", "10:00 AM – 9:00 PM"]
+  ],
+  "hours_note": "Weekend brunch 10:00 AM – 2:30 PM. Open Mondays Dec 14, 21 & 28 (11 AM – 9 PM).",
+  "special_open_days": ["2026-12-14", "2026-12-21", "2026-12-28"],
+  "careers": [
+    {"title": "Front of House Manager", "type": "Full-time · Management", "pay": "$55,000 – $60,000 / year", "summary": "Lead floor operations, guest relations and the FOH team of servers, bartenders, hosts and runners. Manage reservations, POS, cash reconciliation and liquor inventory. Serving It Right required."},
+    {"title": "Sous Chef", "type": "Full-time · Kitchen", "pay": "$52,000 – $58,000 / year", "summary": "Run the kitchen in the Head Chef's absence, train line and prep cooks, manage prep and mise en place, and keep food cost, waste and HACCP logs on track."},
+    {"title": "Head Chef", "type": "Full-time · Kitchen", "pay": "$60,000 – $65,000 / year", "summary": "Lead a 60-seat upscale casual kitchen, Tuesday to Sunday plus weekend brunch. Develop the seasonal farm-to-table menu with the owner and manage Fraser Valley supplier relationships."},
+    {"title": "Executive Chef", "type": "Full-time · Kitchen", "pay": "$70,000 – $75,000 / year", "summary": "Set the culinary direction for Upriver Landing, build and train the kitchen brigade, and own menu development, costing and Fraser Health compliance."}
+  ]
+}
